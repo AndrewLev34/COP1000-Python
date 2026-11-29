@@ -1,0 +1,36 @@
+Searching & Sorting Performance Analyzer
+
+Records Loaded: 1
+Minimum Value: 100
+Maximum Value: 100
+Sample Original Data: [100]
+
+Linear Search: Value 34 not found.
+
+Sorted Sample for Binary Search: [100]
+Search indices 0..0 -> midpoint 0, value 100
+Binary Search: Value 9 not found in the sorted list.
+Total Comparisons: 1
+
+Bubble Sort Started
+Bubble Sort Finished
+Bubble Sorted Sample: [100]
+Execution Time: 0.000005 seconds
+Total Comparisons: 0
+Total Swaps: 0
+
+Python Sort Started
+Python Sorted Sample: [100]
+Execution Time: 0.000003 seconds
+
+Dataset Size-Time Comparison
+
+Small Execution Time (Python Sort): 0.000012 seconds
+Small Execution Time (Bubble Sort): 0.000846 seconds
+
+Medium Execution Time (Python Sort): 0.000056 seconds
+Medium Execution Time (Bubble Sort): 0.020786 seconds
+
+Large Execution Time (Python Sort): 0.000127 seconds
+Large Execution Time (Bubble Sort): 0.000127 seconds
+
